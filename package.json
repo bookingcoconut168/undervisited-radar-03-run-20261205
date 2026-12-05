@@ -1,0 +1,1 @@
+{"description":"Rank Roblox games under 25k visits most likely to pass 100k in 30 days","engines":{"node":">=18"},"license":"MIT","main":"main.ts","name":"undervisited-radar-v3","scripts":{"start":"node main.ts"},"type":"module","version":"3.0.0"}
